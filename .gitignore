@@ -1,5 +1,2 @@
 .DS_Store
-node_modules/
-.cache/
-public
-src/gatsby-types.d.ts
+.wrangler

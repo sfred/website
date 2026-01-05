@@ -1,3 +1,3 @@
-# website
+# sfr.io
 
-A personal website for @sfred
+a personal website for sfred@
